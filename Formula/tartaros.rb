@@ -1,28 +1,28 @@
 class Tartaros < Formula
   desc "Sandbox for coding agents: Seatbelt on macOS, Landlock and seccomp on Linux"
   homepage "https://github.com/carlostapiacl/tartaros"
-  version "0.1.0-alpha.25"
+  version "0.1.0-alpha.27"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.25/tartaros-darwin-arm64"
-      sha256 "dfe6dcb5cfb4845b1f277ae87165ea1069f0d7f895444b668580773a8435b4a7"
+      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.27/tartaros-darwin-arm64"
+      sha256 "0e717fd6c972af0ade5992dfafe3778e87fea6e9a5e58ae5dd7b345e99cd7399"
     end
     on_intel do
-      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.25/tartaros-darwin-x64"
-      sha256 "7330fbff41a0655c9d8a9bac060642f2756453226308e7f9e4e1cac09bb3399c"
+      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.27/tartaros-darwin-x64"
+      sha256 "d24edb41ed8d8b7347bfb848dffefecb1e2f51ed5cb51b9ef73dfbfb92f165bd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.25/tartaros-linux-arm64"
-      sha256 "35e78d215ef5e46e3a335b61386f7212f6ebe5f74ea1bcc4305a9ce04c49552d"
+      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.27/tartaros-linux-arm64"
+      sha256 "68be00116e8220db6238654744c979bcefde7f119b956da8c31a953a2c28913b"
     end
     on_intel do
-      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.25/tartaros-linux-x64"
-      sha256 "aa86716b74cc86e1018c0eb3613ea18a9d9c4d8524d8b4c8bafd3992132cae1d"
+      url "https://github.com/carlostapiacl/tartaros/releases/download/v0.1.0-alpha.27/tartaros-linux-x64"
+      sha256 "f6a7904163961eccd7b64b908172c74b7811b5393053351619a7564ee1620ee9"
     end
   end
 
